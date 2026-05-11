@@ -16,7 +16,7 @@ numpy ~= 1.22.0; python_version < '3.11'
 numpy ~= 1.23.2; python_version >= '3.11' # Earliest version for Python 3.11
 opt_einsum ~= 3.3.0
 packaging ~= 21.3
-protobuf ~= 3.20.3
+protobuf ~= 7.34.1
 six ~= 1.16.0
 termcolor ~= 2.1.1
 typing_extensions ~= 3.10.0.0
@@ -34,7 +34,7 @@ keras-nightly ~= 2.14.0.dev
 tb-nightly ~= 2.13.0.a
 tf-estimator-nightly ~= 2.14.0.dev
 # Test dependencies
-grpcio ~= 1.49.1 # Earliest version for Python 3.11
+grpcio ~= 1.80.0 # Earliest version for Python 3.11
 portpicker ~= 1.5.2
 scipy ~= 1.7.2; python_version < '3.11'
 scipy ~= 1.9.2; python_version >= '3.11' # Earliest version for Python 3.11
@@ -48,7 +48,7 @@ auditwheel ~= 5.0.0
 twine ~= 3.6.0
 # For user tool scripts
 junitparser ~= 2.2.0
-lxml ~= 4.9.1
+lxml ~= 6.1.0
 pylint ~= 2.13.9
 
 # For using Python 3.11 with Bazel 6 (b/286090018)
